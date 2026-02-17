@@ -1,8 +1,7 @@
 ## boltons-practical — Wiki
 
-Эта вики описывает учебный проект `boltons_practical`: набор утилит “в духе boltons”, оформленный как аккуратный Python‑пакет (типизация, реэкспорт API, тесты, документация).
+Эта вики описывает учебный проект `boltons_practical`: набор утилит “в духе boltons”.
 
-Структура страниц повторяет “модульный” формат вики из проекта‑примера по `argparse`: [Argparse_Python Wiki](https://github.com/YaroslavGit28/Argparse_Python/wiki).
 
 ---
 
